@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "code": 6,
-  "name": "3.2",
-  "note": "真人模型 + 立体猛兽群 + 自动更新",
-  "apk": "https://aka.doubaocdn.com/s/CawKfjcarI",
-  "size": 1998848
+  "code": 7,
+  "name": "3.3",
+  "note": "修复石门答题点不动（重试后卡死）",
+  "apk": "https://aka.doubaocdn.com/s/LvVaOUqeM3",
+  "size": 1950313
 }
