@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "code": 7,
-  "name": "3.3",
-  "note": "修复石门答题点不动（重试后卡死）",
-  "apk": "https://aka.doubaocdn.com/s/LvVaOUqeM3",
+  "code": 8,
+  "name": "3.4",
+  "note": "石门变稀（首门255m、间隔300m）+ 路边碎石沟壑岩壁更密 + 兽群血盆大口喷血",
+  "apk": "https://aka.doubaocdn.com/s/L7MgezmZb3",
   "size": 1950313
 }
