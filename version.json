@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "code": 15,
-  "name": "4.5-20261210",
-  "note": "主角改为 8 帧预渲染 3D 卡通渲染跑姿序列帧（去白边、按书包锚点对齐、帧率随速度变化），彻底替换手工多边形人偶；场景加夜色雾化与远景渐隐，阴影缩小，跑道杂物清理",
-  "apk": "https://aka.doubaocdn.com/s/eLCaIVQrUL",
-  "size": 2478697
+  "code": 16,
+  "name": "4.6-20261210",
+  "note": "修复手机端主角黑色方块：序列帧改为 PNG 经 canvas→DataTexture 上传，alpha 通道在所有 WebView 生效，边缘去白边；APK 3.3MB",
+  "apk": "https://aka.doubaocdn.com/s/WUgpW273FZ",
+  "size": 3306089
 }
