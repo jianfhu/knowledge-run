@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "code": 16,
-  "name": "4.6-20261210",
-  "note": "修复手机端主角黑色方块：序列帧改为 PNG 经 canvas→DataTexture 上传，alpha 通道在所有 WebView 生效，边缘去白边；APK 3.3MB",
-  "apk": "https://aka.doubaocdn.com/s/WUgpW273FZ",
-  "size": 3306089
+  "code": 17,
+  "name": "4.7-20261210",
+  "note": "修复黑块根因：手机 WebGL1 不支持非 2 次幂纹理 repeat，改为 8 张独立帧纹理（340x512）逐帧切换；同时删除跑道上的施工坑/沟壑障碍，主角脚底贴地微调",
+  "apk": "https://aka.doubaocdn.com/s/neoDBySBId",
+  "size": 3310185
 }
